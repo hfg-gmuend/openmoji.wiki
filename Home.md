@@ -8,3 +8,26 @@ Some of the helper scripts have additional dependencies
 
 * librsvg, install via `brew install librsvg`
 * pngquant, install via `brew install pngquant`
+
+## Check List New Release
+
+https://github.com/hfg-gmuend/openmoji
+
+- Double check all tests green? `npm test`
+- Beauty svg src files: `npm run pretty-src-svg`
+- Export svg: `npm run export-svg`
+- Export png: `npm run export-png`
+- Export svg for fonts: npm run export-svg-font
+- Generate the OpenMoji fonts: [instructions](https://github.com/hfg-gmuend/openmoji/tree/master/font#generate-fonts)
+- Generate css font embed file: `npm run node helpers/generate-font-css.js`
+- Update changelog (version tag, date and text)
+- Export release zips (72x72, 618x618, svg)
+- Add version tag in package.json
+- Publish release on Github
+
+https://github.com/hfg-gmuend/openmoji-website
+
+- Update openmoji.json and svg/png files in openmoji-website/data
+- Update release links on website
+- Add version tag in package.json
+- Publish website
