@@ -17,7 +17,7 @@ https://github.com/hfg-gmuend/openmoji
 - Beauty svg src files: `npm run pretty-src-svg`
 - Export svg: `npm run export-svg`
 - Export png: `npm run export-png`
-- Export svg for fonts: npm run export-svg-font
+- Export svg for fonts: `npm run export-svg-font`
 - Generate the OpenMoji fonts: [instructions](https://github.com/hfg-gmuend/openmoji/tree/master/font#generate-fonts)
 - Generate css font embed file: `npm run node helpers/generate-font-css.js`
 - Update changelog (version tag, date and text)
