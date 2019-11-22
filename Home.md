@@ -32,8 +32,15 @@ https://github.com/hfg-gmuend/openmoji-website
 - Add version tag in package.json
 - Publish website
 
+
 ## Run individual test
 e.g. all "xxx layer existing" tests
 ```
 node_modules/.bin/mocha --grep "layer existing" --reporter mochawesome --reporter-options reportDir=test/report,reportFilename=report,json=false,code=false,cdn=true,reportTitle=OpenMoji-Tester,reportPageTitle=OpenMoji-Tester test/*.js --openmoji-data-json $PWD/data/openmoji.json --openmoji-src-folder $PWD/src
+```
+
+## Run SVGO on individual file
+
+```
+node_modules/.bin/svgo src/activities/arts-crafts/1F3A8.svg --config helpers/beautify-svg.yml
 ```
