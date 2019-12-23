@@ -19,9 +19,10 @@ https://github.com/hfg-gmuend/openmoji
 - Generate the OpenMoji fonts: [instructions](https://github.com/hfg-gmuend/openmoji/tree/master/font#generate-fonts)
 - Generate css font embed file: `node helpers/generate-font-css.js`
 - Update changelog (version tag, date and text)
-- Export release zips (72x72, 618x618, svg)
-- Add version tag in package.json
+- Update version tag in package.json
+- Export release zips (72x72, 618x618, svg): `npm run export-zip`
 - Publish release on Github
+- Publish node package: `npm publish`
 
 https://github.com/hfg-gmuend/openmoji-website
 
