@@ -14,9 +14,7 @@ Some of the helper scripts have additional dependencies
 https://github.com/hfg-gmuend/openmoji
 
 - Double check all tests green? `npm test`
-- Beauty svg src files: `npm run pretty-src-svg`
-- Export svg: `npm run export-svg`
-- Export png: `npm run export-png`
+- Exported production color/black files: `npm run generate`
 - Export svg for fonts: `npm run export-svg-font`
 - Generate the OpenMoji fonts: [instructions](https://github.com/hfg-gmuend/openmoji/tree/master/font#generate-fonts)
 - Generate css font embed file: `node helpers/generate-font-css.js`
