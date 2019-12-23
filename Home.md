@@ -21,7 +21,7 @@ https://github.com/hfg-gmuend/openmoji
 - Update changelog (version tag, date and text)
 - Update version tag in package.json
 - Export release zips (72x72, 618x618, svg): `npm run export-zip`
-- Publish release on Github
+- Publish release on Github (add release notes, add zips)
 - Publish node package: `npm publish`
 
 https://github.com/hfg-gmuend/openmoji-website
