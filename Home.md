@@ -48,5 +48,5 @@ node_modules/.bin/svgo src/activities/arts-crafts/1F3A8.svg --config helpers/bea
 How to fix file name differences between case-sensitive file system (Linux) and case-insensitive file system (Windows, macOS) ... [see also](https://blog.jetbrains.com/idea/2016/06/how-to-support-case-only-rename-in-git/).
 
 ```
-git mv --force black/svg/2b0c.png black/svg/2B0C.png
+git mv black/svg/2b0c.png black/svg/2B0C.png
 ```
