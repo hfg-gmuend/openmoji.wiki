@@ -1,4 +1,4 @@
-## Development Environment Setup (OS X)  
+## Development Environment Setup  
 
 Install Node.js, see https://github.com/hfg-gmuend/openmoji/blob/master/CONTRIBUTING.md#developer-setup
 
