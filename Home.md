@@ -6,7 +6,7 @@ Install Node.js, see https://github.com/hfg-gmuend/openmoji/blob/master/CONTRIBU
 
 Some of the helper scripts have additional dependencies
 
-* librsvg, install via `brew install librsvg`
+* librsvg, install via `brew install librsvg` (macOS) `apt-get install librsvg2-bin` (ubuntu)
 * pngquant, install via `brew install pngquant`
 
 ## Check List New Release
