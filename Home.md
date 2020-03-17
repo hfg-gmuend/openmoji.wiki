@@ -21,6 +21,7 @@ https://github.com/hfg-gmuend/openmoji
 - Double check all tests green? `npm test`
 - Exported production color/black files: `npm run generate`
 - Export svg for fonts: `npm run export-svg-font`
+- Update version tag in font/scfbuild-color.yml and font/scfbuild-black.yml
 - Generate the OpenMoji fonts: `./helpers/generate-fonts.sh`
 - Generate css font embed file: `node helpers/generate-font-css.js`
 - Update changelog (version tag, date and text)
