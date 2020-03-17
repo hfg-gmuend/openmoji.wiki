@@ -32,7 +32,7 @@ https://github.com/hfg-gmuend/openmoji
 
 https://github.com/hfg-gmuend/openmoji-website
 
-- Update version tag in package.json
+- Update OpenMoji dependency in package.json
 - Update svg/png files in openmoji-website/data
 - Update release links on website
 - Add version tag in package.json
