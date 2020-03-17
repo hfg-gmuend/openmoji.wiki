@@ -35,7 +35,6 @@ https://github.com/hfg-gmuend/openmoji-website
 - Update version tag in package.json
 - Update OpenMoji dependency in package.json
 - Update svg/png files in openmoji-website/data, run `npm install`
-- Publish release on Github
 - Publish website
 
 ## Fix case-sensitivity file name issue
