@@ -43,3 +43,18 @@ How to fix file name differences between case-sensitive file system (Linux) and 
 ```
 git mv black/svg/2b0c.png black/svg/2B0C.png
 ```
+bash script code snippet
+```bash
+#!/usr/bin/env bash
+SCRIPTPATH="$( cd "$(dirname "$0")" ; pwd -P )"
+cd "$SCRIPTPATH"
+
+hexcodes=("2b0c" "2b0d" "2b8f")
+
+for hex_lower in ${hexcodes[@]}; do
+  hex_upper=$(echo "$hex_lower" | awk '{print toupper($0)}')
+  echo ${hex_lower} ${hex_upper}
+  git mv data/black/svg/${hex_lower}.svg data/black/svg/${hex_upper}.svg
+  git mv data/color/svg/${hex_lower}.svg data/color/svg/${hex_upper}.svg
+done
+```
