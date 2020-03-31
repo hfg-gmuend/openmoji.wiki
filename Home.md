@@ -14,6 +14,9 @@ Some of the helper scripts have additional dependencies
 - `brew install pngquant` (macOS)
 - `apt-get install pngquant` (ubuntu)
 
+**shellcheck**
+- `brew install shellcheck` (macOS)
+
 ## Check List New Release
 
 https://github.com/hfg-gmuend/openmoji
