@@ -40,6 +40,12 @@ https://github.com/hfg-gmuend/openmoji-website
 - Update svg/png files in openmoji-website/data, run `npm install`
 - Publish website
 
+## Force Pretty Source with SVGO
+
+```
+find src/ -type f -name '*.svg' -print0 | xargs -0 -n 1 -P 6 node_modules/.bin/svgo --config helpers/beautify-svg.yml
+```
+
 ## Fix case-sensitivity file name issue
 How to fix file name differences between case-sensitive file system (Linux) and case-insensitive file system (Windows, macOS) ... [see also](https://blog.jetbrains.com/idea/2016/06/how-to-support-case-only-rename-in-git/).
 
