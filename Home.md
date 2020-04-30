@@ -1,22 +1,3 @@
-## Development Environment Setup  
-
-Install Node.js, see https://github.com/hfg-gmuend/openmoji/blob/master/CONTRIBUTING.md#developer-setup
-
-## Additional Dependencies
-
-Some of the helper scripts have additional dependencies
-
-**librsvg**
-- `brew install librsvg` (macOS)
-- `apt-get install librsvg2-bin` (ubuntu)
-
-**pngquant**
-- `brew install pngquant` (macOS)
-- `apt-get install pngquant` (ubuntu)
-
-**shellcheck**
-- `brew install shellcheck` (macOS)
-
 ## Check List New Release
 
 https://github.com/hfg-gmuend/openmoji
