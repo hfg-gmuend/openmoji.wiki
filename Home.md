@@ -48,3 +48,32 @@ for hex_lower in ${hexcodes[@]}; do
   git mv data/color/svg/${hex_lower}.svg data/color/svg/${hex_upper}.svg
 done
 ```
+
+## .github/workflows/autoresponder-ooo.yml
+
+```
+name: Autoresponder Out of Office
+
+on:
+  issues:
+    types: [opened]
+  issue_comment:
+    types: [created]
+  pull_request:
+    types: [opened]
+
+jobs:
+  auto-response:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: derekprior/add-autoresponse@master
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      with:
+        respondableId: ${{ github.event.issue.node_id }}
+        response: "🏝 OpenMoji is on hold over summer (project maintainers are out of office until Oct 2020)."
+        author: ${{ github.event.issue.user.login }}
+        exemptedAuthors: "carlinmack, b-g"
+
+```
