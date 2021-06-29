@@ -11,8 +11,7 @@ https://github.com/hfg-gmuend/openmoji
 - Export release zips (72x72, 618x618, svg): `npm run export-zip`
 - Publish release on Github (add release notes, add zips)
 - Publish node package: `npm publish`
-- Export 512x512 zip for Emojipedia: `npm run export-emojipedia`
-- Send email to Emojipedia :)
+
 
 https://github.com/hfg-gmuend/openmoji-website
 
@@ -20,6 +19,13 @@ https://github.com/hfg-gmuend/openmoji-website
 - Update OpenMoji dependency in package.json
 - Update svg/png files in openmoji-website/data, run `npm install`
 - Publish website
+
+
+https://emojipedia.org/
+
+- Export 512x512 zip for Emojipedia: `npm run export-emojipedia`
+- Send email to Emojipedia :)
+
 
 ## Force Pretty Source with SVGO
 
