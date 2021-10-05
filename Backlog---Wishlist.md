@@ -1,0 +1,1 @@
+- Add numbers and letters like äöüß missing #337
