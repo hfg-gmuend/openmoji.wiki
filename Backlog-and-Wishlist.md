@@ -1,1 +1,2 @@
 - Add numbers and letters like äöüß missing #337
+- Add special interest emoji: "DJ" (disc jockey, party) #47 
