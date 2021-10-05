@@ -1,2 +1,4 @@
 - Add numbers and letters like äöüß missing #337
 - Add special interest emoji: "DJ" (disc jockey, party) #47 
+- Albania: Redesign central element #150
+- British Indian Ocean Territory and Diego Garcia: Add the emblem #150
