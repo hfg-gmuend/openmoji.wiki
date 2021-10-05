@@ -3,3 +3,4 @@
 - Albania: Redesign central element #150
 - British Indian Ocean Territory and Diego Garcia: Add the emblem #150
 - Standardising question marks #146 
+- More open source brands and logos #240 
