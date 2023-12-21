@@ -20,6 +20,11 @@ https://github.com/hfg-gmuend/openmoji-website
 - Publish website
 
 
+https://openmoji-tester.glitch.me/
+
+- Update openmoji.json in openmoji-tester/openmoji/data/openmoji-tester.json
+
+
 https://emojipedia.org/
 
 - Export 512x512 zip for Emojipedia: `npm run export-emojipedia`
