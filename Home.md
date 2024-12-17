@@ -17,6 +17,7 @@ https://github.com/hfg-gmuend/openmoji-website
 - Update version tag in package.json
 - Update OpenMoji dependency in package.json
 - Update svg/png files in openmoji-website/data, run `npm install`
+- Update Emoji version in `src/components/index/SmallOverview/SmallOverview.astro`
 - Publish website
 
 
