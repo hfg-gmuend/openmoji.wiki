@@ -24,6 +24,7 @@ https://github.com/hfg-gmuend/openmoji-website
 https://openmoji-tester.glitch.me/
 
 - Update openmoji.json in openmoji-tester/openmoji/data/openmoji-tester.json
+- Pull latest version in Glitch for openmoji-tester.glitch.me
 
 
 https://emojipedia.org/
