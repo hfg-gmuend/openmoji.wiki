@@ -1,3 +1,5 @@
+TODO: Zenodo account and DOI
+
 ## Check List New Release
 
 https://github.com/hfg-gmuend/openmoji
